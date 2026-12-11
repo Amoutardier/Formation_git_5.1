@@ -1,1 +1,4 @@
-- pate à pizza\n- sauce tomate\n- basilic
+- pate à pizza
+- sauce tomate
+- basilic
+- fromage (non vegan)
